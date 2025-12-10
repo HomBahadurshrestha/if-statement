@@ -1,0 +1,7 @@
+C:\Users\Lenovo\source\repos\if statement\bin\Debug\if statement.exe.config
+C:\Users\Lenovo\source\repos\if statement\bin\Debug\if statement.exe
+C:\Users\Lenovo\source\repos\if statement\bin\Debug\if statement.pdb
+C:\Users\Lenovo\source\repos\if statement\obj\Debug\if statement.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\if statement\obj\Debug\if statement.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\if statement\obj\Debug\if statement.exe
+C:\Users\Lenovo\source\repos\if statement\obj\Debug\if statement.pdb
